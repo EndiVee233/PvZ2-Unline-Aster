@@ -1,19 +1,319 @@
 {
-  "version": 1,
-  "offers": [
-    {"plant": "uncharted_haystack", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
-    {"plant": "uncharted_haystack", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10},
-    {"plant": "moton", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
-    {"plant": "moton", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10},
-    {"plant": "electricitea", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
-    {"plant": "electricitea", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10},
-    {"plant": "zoybeanpod", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
-    {"plant": "zoybeanpod", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10},
-    {"plant": "stickybombrice", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
-    {"plant": "stickybombrice", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10},
-    {"plant": "happyleek", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
-    {"plant": "happyleek", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10},
-    {"plant": "ghostpepper", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
-    {"plant": "ghostpepper", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10}
+  "version": 2,
+  "baseCount": 1,
+  "randomCount": 2,
+  "padCount": 3,
+  "refreshTime": 64800,
+  "refreshCost": [
+    10,
+    20,
+    20,
+    50,
+    50,
+    100,
+    100,
+    200,
+    200,
+    500
+  ],
+  "base": [
+    {
+      "ObjectId": 1161,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1198,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1197,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500
+    }
+  ],
+  "random": [
+    {
+      "ObjectId": 1162,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1163,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1171,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1183,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1186,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1258,
+      "Quantity": 5,
+      "Price": 500,
+      "Probility": 1
+    },
+    {
+      "ObjectId": 32001,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "草垛碎片",
+      "Key": "uncharted_haystack/plant"
+    },
+    {
+      "ObjectId": 32002,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "魔藤碎片",
+      "Key": "moton/plant"
+    },
+    {
+      "ObjectId": 32003,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "电力绿茶碎片",
+      "Key": "electricitea/plant"
+    },
+    {
+      "ObjectId": 32005,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "黏弹糯米碎片",
+      "Key": "stickybombrice/plant"
+    },
+    {
+      "ObjectId": 32006,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "阳光韭菜碎片",
+      "Key": "happyleek/plant"
+    },
+    {
+      "ObjectId": 32007,
+      "Quantity": 5,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "幽灵辣椒碎片",
+      "Key": "ghostpepper/plant"
+    }
+  ],
+  "pad": [
+    {
+      "ObjectId": 1361,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1398,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1397,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1362,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1363,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1371,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1383,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 1386,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500
+    },
+    {
+      "ObjectId": 22001,
+      "Quantity": 2,
+      "Probility": 1,
+      "Price": 400
+    },
+    {
+      "ObjectId": 22002,
+      "Quantity": 2,
+      "Probility": 1,
+      "Price": 400
+    },
+    {
+      "ObjectId": 22003,
+      "Quantity": 2,
+      "Probility": 1,
+      "Price": 400
+    },
+    {
+      "ObjectId": 22004,
+      "Quantity": 2,
+      "Probility": 1,
+      "Price": 400
+    },
+    {
+      "ObjectId": 22005,
+      "Quantity": 2,
+      "Probility": 1,
+      "Price": 400
+    },
+    {
+      "ObjectId": 22006,
+      "Quantity": 2,
+      "Probility": 1,
+      "Price": 400
+    },
+    {
+      "ObjectId": 22007,
+      "Quantity": 2,
+      "Probility": 1,
+      "Price": 400
+    },
+    {
+      "ObjectId": 22008,
+      "Quantity": 2,
+      "Probility": 1,
+      "Price": 400
+    },
+    {
+      "ObjectId": 22009,
+      "Quantity": 2,
+      "Probility": 1,
+      "Price": 400
+    },
+    {
+      "ObjectId": 22010,
+      "Quantity": 2,
+      "Probility": 1,
+      "Price": 400
+    },
+    {
+      "ObjectId": 22011,
+      "Quantity": 2,
+      "Probility": 1,
+      "Price": 400
+    },
+    {
+      "ObjectId": 22012,
+      "Quantity": 2,
+      "Probility": 1,
+      "Price": 400
+    },
+    {
+      "ObjectId": 32101,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "草垛装扮碎片",
+      "Key": "uncharted_haystack/costume"
+    },
+    {
+      "ObjectId": 32102,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "魔藤装扮碎片",
+      "Key": "moton/costume"
+    },
+    {
+      "ObjectId": 32103,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "电力绿茶装扮碎片",
+      "Key": "electricitea/costume"
+    },
+    {
+      "ObjectId": 32104,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "僵尸豆荚装扮碎片",
+      "Key": "zoybeanpod/costume"
+    },
+    {
+      "ObjectId": 32105,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "黏弹糯米装扮碎片",
+      "Key": "stickybombrice/costume"
+    },
+    {
+      "ObjectId": 32106,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "阳光韭菜装扮碎片",
+      "Key": "happyleek/costume"
+    },
+    {
+      "ObjectId": 32107,
+      "Quantity": 6,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "幽灵辣椒装扮碎片",
+      "Key": "ghostpepper/costume"
+    },
+    {
+      "ObjectId": 32201,
+      "Quantity": 5000,
+      "Probility": 1,
+      "Price": 400,
+      "Label": "金币",
+      "Key": "coins/coins"
+    },
+    {
+      "ObjectId": 32202,
+      "Quantity": 10,
+      "Probility": 1,
+      "Price": 500,
+      "Label": "钻石",
+      "Key": "diamonds/diamonds"
+    }
   ]
 }

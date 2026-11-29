@@ -72,54 +72,6 @@
       "Quantity": 5,
       "Price": 500,
       "Probility": 1
-    },
-    {
-      "ObjectId": 32001,
-      "Quantity": 5,
-      "Probility": 1,
-      "Price": 500,
-      "Label": "草垛碎片",
-      "Key": "uncharted_haystack/plant"
-    },
-    {
-      "ObjectId": 32002,
-      "Quantity": 5,
-      "Probility": 1,
-      "Price": 500,
-      "Label": "魔藤碎片",
-      "Key": "moton/plant"
-    },
-    {
-      "ObjectId": 32003,
-      "Quantity": 5,
-      "Probility": 1,
-      "Price": 500,
-      "Label": "电力绿茶碎片",
-      "Key": "electricitea/plant"
-    },
-    {
-      "ObjectId": 32005,
-      "Quantity": 5,
-      "Probility": 1,
-      "Price": 500,
-      "Label": "黏弹糯米碎片",
-      "Key": "stickybombrice/plant"
-    },
-    {
-      "ObjectId": 32006,
-      "Quantity": 5,
-      "Probility": 1,
-      "Price": 500,
-      "Label": "阳光韭菜碎片",
-      "Key": "happyleek/plant"
-    },
-    {
-      "ObjectId": 32007,
-      "Quantity": 5,
-      "Probility": 1,
-      "Price": 500,
-      "Label": "幽灵辣椒碎片",
-      "Key": "ghostpepper/plant"
     }
   ],
   "pad": [
@@ -244,60 +196,12 @@
       "Price": 400
     },
     {
-      "ObjectId": 32101,
-      "Quantity": 6,
-      "Probility": 1,
-      "Price": 500,
-      "Label": "草垛装扮碎片",
-      "Key": "uncharted_haystack/costume"
-    },
-    {
-      "ObjectId": 32102,
-      "Quantity": 6,
-      "Probility": 1,
-      "Price": 500,
-      "Label": "魔藤装扮碎片",
-      "Key": "moton/costume"
-    },
-    {
-      "ObjectId": 32103,
-      "Quantity": 6,
-      "Probility": 1,
-      "Price": 500,
-      "Label": "电力绿茶装扮碎片",
-      "Key": "electricitea/costume"
-    },
-    {
       "ObjectId": 32104,
       "Quantity": 6,
       "Probility": 1,
       "Price": 500,
       "Label": "僵尸豆荚装扮碎片",
       "Key": "zoybeanpod/costume"
-    },
-    {
-      "ObjectId": 32105,
-      "Quantity": 6,
-      "Probility": 1,
-      "Price": 500,
-      "Label": "黏弹糯米装扮碎片",
-      "Key": "stickybombrice/costume"
-    },
-    {
-      "ObjectId": 32106,
-      "Quantity": 6,
-      "Probility": 1,
-      "Price": 500,
-      "Label": "阳光韭菜装扮碎片",
-      "Key": "happyleek/costume"
-    },
-    {
-      "ObjectId": 32107,
-      "Quantity": 6,
-      "Probility": 1,
-      "Price": 500,
-      "Label": "幽灵辣椒装扮碎片",
-      "Key": "ghostpepper/costume"
     },
     {
       "ObjectId": 32201,

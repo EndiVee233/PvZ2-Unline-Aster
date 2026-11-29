@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "offers": [
+    {"plant": "uncharted_haystack", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
+    {"plant": "uncharted_haystack", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10},
+    {"plant": "moton", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
+    {"plant": "moton", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10},
+    {"plant": "electricitea", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
+    {"plant": "electricitea", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10},
+    {"plant": "zoybeanpod", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
+    {"plant": "zoybeanpod", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10},
+    {"plant": "stickybombrice", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
+    {"plant": "stickybombrice", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10},
+    {"plant": "happyleek", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
+    {"plant": "happyleek", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10},
+    {"plant": "ghostpepper", "kind": "plant", "quantity": 5, "currency": "coins", "price": 5000},
+    {"plant": "ghostpepper", "kind": "costume", "quantity": 6, "currency": "diamonds", "price": 10}
+  ]
+}

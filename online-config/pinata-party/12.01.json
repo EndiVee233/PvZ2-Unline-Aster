@@ -146,7 +146,7 @@
         "NormalPresentTable": "egypt_normal_01",
         "ShinyPresentTable": "egypt_shiny_01",
         "StageModule": "RTID(EgyptStage@LevelModules)",
-        "challengeDropGroupId": "100",
+        "challengeDropGroupId": "100"
       }
     },
     {

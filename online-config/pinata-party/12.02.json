@@ -1,0 +1,539 @@
+{
+  "#comment": "Egypt Challenge 1",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[关于传送带减速……]",
+        "LevelIndex": 113,
+        "LevelNumber": 1,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Story": {
+          "Replay": true,
+          "BeforeBattle": [
+            {
+              "Event": "Enter",
+              "NPC": "Penny"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "玩家，你知道传送带减速吗？"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "不知道也没事，我来给你讲一下吧。",
+              "Action": "GENERAL",
+              "Duration": "MEDIUM"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "当传送带植物堆叠时，传送带会发生明显的减速。",
+              "Action": "EXCITED"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "……"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "比如现在！",
+              "Action": "GENERAL",
+              "Duration": "MEDIUM"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "嗯，我知道。",
+              "Action": "EXCITED"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "我知道，你已经经历过这个关卡的原型了。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "所以……",
+              "Action": "EXCITED"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "速战速决。",
+              "Action": "EXCITED"
+            },
+            {
+              "Event": "Exit",
+              "NPC": "Penny"
+            }
+          ],
+          "AfterBattle": [
+            {
+              "Event": "Enter",
+              "NPC": "winnieicon"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "明天，我给你展示不一样的东西。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "做好准备哦，可能会比较吃开局！"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "别忘了来挑战哦！"
+            },
+            {
+              "Event": "Exit",
+              "NPC": "winnieicon"
+            }
+          ]
+        },
+        "LevelType": "PinataParty",
+        "HUD": {
+          "Shovel": true,
+          "TacticalCucumber": true,
+          "PlantFood": true,
+          "BuySun": false
+        },
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(EgyptMowers@LevelModules)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Gravestones@CurrentLevel)",
+          "RTID(ConveyorBelt@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(ChallengeModule@CurrentLevel)"
+        ],
+        "MusicType": "MiniGame_A",
+        "Name": "[12.2 传送带机制]",
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(EgyptStage@LevelModules)"
+      }
+    },
+    {
+      "aliases": [
+        "Waves"
+      ],
+      "objclass": "WaveGeneratorProperties",
+      "objdata": {
+        "AddToZombiePool": [
+          {
+            "Type": "RTID(mummy@ZombieTypes)"
+          }
+        ],
+        "FlagWaveInterval": 10,
+        "LevelXMLFilename": "egyptchallenge0-1.xml",
+        "WaveCount": 10,
+        "WaveSpendingPointIncrement": 40,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 1,
+              "Enabled": true,
+              "TimeSpread": 100,
+              "Waves": 1
+            },
+            "SpawnColEnd": 8,
+            "SpawnColStart": 5,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 3,
+              "Enabled": true,
+              "TimeSpread": 300,
+              "Waves": 3
+            },
+            "SpawnColEnd": 8,
+            "SpawnColStart": 5,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 4,
+              "Enabled": true,
+              "TimeSpread": 400,
+              "Waves": 3
+            },
+            "SpawnColEnd": 8,
+            "SpawnColStart": 5,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 4,
+              "Enabled": true,
+              "TimeSpread": 400,
+              "Waves": 4
+            },
+            "SpawnColEnd": 7,
+            "SpawnColStart": 5,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 4,
+              "Enabled": true,
+              "TimeSpread": 400,
+              "Waves": 4
+            },
+            "SpawnColEnd": 7,
+            "SpawnColStart": 4,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 5,
+              "Enabled": true,
+              "TimeSpread": 500,
+              "Waves": 5
+            },
+            "SpawnColEnd": 7,
+            "SpawnColStart": 4,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "SpawnPlantFoodCount": 1,
+            "Event": {
+              "Count": 6,
+              "Enabled": true,
+              "TimeSpread": 600,
+              "Waves": 6
+            },
+            "SpawnColEnd": 7,
+            "SpawnColStart": 5,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 2,
+              "Enabled": true,
+              "TimeSpread": 200,
+              "Waves": 2
+            },
+            "SpawnColEnd": 5,
+            "SpawnColStart": 3,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Gravestones"
+      ],
+      "objclass": "GravestoneProperties",
+      "objdata": {
+        "Overrides": [
+          {
+            "mX": 4,
+            "mY": 0
+          },
+          {
+            "mX": 5,
+            "mY": 0
+          },
+          {
+            "mX": 4,
+            "mY": 1
+          },
+          {
+            "mX": 6,
+            "mY": 1
+          },
+          {
+            "mX": 5,
+            "mY": 2
+          },
+          {
+            "mX": 6,
+            "mY": 0
+          },
+          {
+            "mX": 4,
+            "mY": 2
+          },
+          {
+            "mX": 6,
+            "mY": 3
+          },
+          {
+            "mX": 7,
+            "mY": 3
+          },
+          {
+            "mX": 8,
+            "mY": 4
+          },
+          {
+            "mX": 4,
+            "mY": 5
+          },
+          {
+            "mX": 7,
+            "mY": 0
+          },
+          {
+            "mX": 6,
+            "mY": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "ConveyorBelt"
+      ],
+      "objclass": "ConveyorSeedBankProperties",
+      "objdata": {
+        "DropDelayConditions": [
+          {
+            "Delay": 6,
+            "MaxPackets": 0
+          },
+          {
+            "Delay": 12,
+            "MaxPackets": 1
+          },
+          {
+            "Delay": 16,
+            "MaxPackets": 2
+          },
+          {
+            "Delay": 20,
+            "MaxPackets": 3
+          },
+          {
+            "Delay": 23,
+            "MaxPackets": 4
+          }
+        ],
+        "InitialPlantList": [
+          {
+            "MinCount": 3,
+            "PlantType": "bloomerang",
+            "Weight": 100
+          },
+          {
+            "MinCount": 3,
+            "PlantType": "cabbagepult",
+            "Weight": 85
+          },
+          {
+            "MinCount": 2,
+            "PlantType": "potatomine",
+            "Weight": 50
+          },
+          {
+            "MaxCount": 3,
+            "PlantType": "wallnut",
+            "Weight": 30
+          }
+        ],
+        "SpeedConditions": [
+          {
+            "MaxPackets": 0,
+            "Speed": 120
+          }
+        ]
+      }
+    }
+  ],
+  "version": 1
+}

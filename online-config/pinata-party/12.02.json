@@ -113,8 +113,7 @@
           "RTID(Waves@CurrentLevel)",
           "RTID(Gravestones@CurrentLevel)",
           "RTID(ConveyorBelt@CurrentLevel)",
-          "RTID(DefaultZombieWinCondition@LevelModules)",
-          "RTID(ChallengeModule@CurrentLevel)"
+          "RTID(DefaultZombieWinCondition@LevelModules)"
         ],
         "MusicType": "MiniGame_A",
         "Name": "[12.2 传送带机制]",

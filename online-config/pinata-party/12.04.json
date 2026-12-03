@@ -1,0 +1,380 @@
+{
+  "#comment": "Egypt Challenge LastStand A",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[强攻，硬战]",
+        "LevelNumber": 1,
+        "LevelIndex": 114,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Story": {
+          "Replay": false,
+          "BeforeBattle": [
+            {
+              "Event": "Enter",
+              "NPC": "Penny"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "这里再次拉开了坚不可摧的序幕。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "为什么是再次？",
+              "Action": "GENERAL",
+              "Duration": "MEDIUM"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "你明白的。",
+              "Action": "EXCITED"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "准备全屏布满豌豆吧——"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "哪怕是以数量取胜！",
+              "Action": "GENERAL",
+              "Duration": "MEDIUM"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "祝你好运。",
+              "Action": "EXCITED"
+            },
+            {
+              "Event": "Exit",
+              "NPC": "Penny"
+            }
+          ],
+          "AfterBattle": [
+            {
+              "Event": "Enter",
+              "NPC": "winnieicon"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "干的不错，玩家。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "但明天，你可能就比较麻烦了。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "提前告诉你吧，木乃伊记忆。"
+            },
+            {
+              "Event": "Exit",
+              "NPC": "winnieicon"
+            }
+          ]
+        },
+        "LevelType": "PinataParty",
+        "HUD": {
+          "Shovel": true,
+          "TacticalCucumber": true,
+          "PlantFood": true,
+          "BuySun": true
+        },
+        "Modules": [
+          "RTID(ChallengeModule@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(EgyptMowers@LevelModules)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Gravestones@CurrentLevel)",
+          "RTID(LastStandSeedBank@CurrentLevel)",
+          "RTID(LastStand@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)"
+        ],
+        "Name": "[12.4 坚不可摧]",
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(EgyptStage@LevelModules)",
+        "MusicType": "MiniGame_A"
+      }
+    },
+    {
+      "aliases": [
+        "Waves"
+      ],
+      "objclass": "WaveGeneratorProperties",
+      "objdata": {
+        "ZombiePool": [
+          {
+            "Type": "RTID(mummy@ZombieTypes)"
+          }
+        ],
+        "FlagWaveInterval": 7,
+        "LevelXMLFilename": "egypt_challenge_laststand_a.xml",
+        "SpawnColEnd": 9,
+        "SpawnColStart": 6,
+        "WaveCount": 7,
+        "WaveSpendingPointIncrement": 50,
+        "WaveSpendingPoints": 800,
+        "Waves": [
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 10,
+              "Enabled": true,
+              "TimeSpread": 500,
+              "Waves": 5
+            },
+            "SpawnColEnd": 8,
+            "SpawnColStart": 5,
+            "Zombies": [
+              {
+                "Row": "5",
+                "Type": "RTID(camel_twohump@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(camel_twohump@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "4",
+                "Type": "RTID(camel_twohump@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(camel_twohump@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 10,
+              "Enabled": true,
+              "TimeSpread": 500,
+              "Waves": 5
+            },
+            "SpawnColEnd": 8,
+            "SpawnColStart": 5,
+            "Zombies": [
+              {
+                "Row": "5",
+                "Type": "RTID(camel_twohump@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(camel_twohump@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(camel_twohump@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "1",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 10,
+              "Enabled": true,
+              "TimeSpread": 500,
+              "Waves": 5
+            },
+            "SpawnColEnd": 8,
+            "SpawnColStart": 5,
+            "Zombies": [
+              {
+                "Row": "4",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "1",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(camel_onehump@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 14,
+              "Enabled": true,
+              "TimeSpread": 500,
+              "Waves": 7
+            },
+            "SpawnColEnd": 8,
+            "SpawnColStart": 5,
+            "Zombies": [
+              {
+                "Row": "5",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(mummy@ZombieTypes)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Gravestones"
+      ],
+      "objclass": "GravestoneProperties",
+      "objdata": {
+        "GravestoneCount": 6,
+        "SpawnColumnEnd": 9,
+        "SpawnColumnStart": 3
+      }
+    },
+    {
+      "aliases": [
+        "LastStandSeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "PresetPlantList": [
+          "peashooter",
+          "wallnut",
+          "potatomine",
+          "cabbagepult"
+        ],
+        "SelectionMethod": "preset"
+      }
+    },
+    {
+      "aliases": [
+        "LastStand"
+      ],
+      "objclass": "LastStandMinigameProperties",
+      "objdata": {
+        "StartingPlantfood": 2,
+        "StartingSun": 3350
+      }
+    }
+  ],
+  "version": 1
+}

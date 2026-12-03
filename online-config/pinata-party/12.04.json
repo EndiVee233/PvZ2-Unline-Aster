@@ -1,5 +1,5 @@
 {
-  "#comment": "Egypt Challenge LastStand A",
+  "#comment": "多给点坚果墙碎片",
   "objects": [
     {
       "objclass": "LevelDefinition",
@@ -90,7 +90,6 @@
           "BuySun": true
         },
         "Modules": [
-          "RTID(ChallengeModule@CurrentLevel)",
           "RTID(ZombiesDeadWinCon@LevelModules)",
           "RTID(EgyptMowers@LevelModules)",
           "RTID(Waves@CurrentLevel)",

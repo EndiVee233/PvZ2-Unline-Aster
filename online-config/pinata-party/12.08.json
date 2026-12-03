@@ -1,0 +1,291 @@
+{
+  "#comment": "多给点豌豆射手碎片",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[最简单的一关]",
+        "LevelNumber": 5,
+        "LevelIndex": 105,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Story": {
+          "Replay": false,
+          "BeforeBattle": [
+            {
+              "Event": "Enter",
+              "NPC": "Penny"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "今天可能会是你打过最简单的一关。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "……",
+              "Action": "GENERAL",
+              "Duration": "MEDIUM"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "不，不可能吧。",
+              "Action": "EXCITED"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "僵尸们怎么会跑的这么快……",
+              "Action": "EXCITED"
+            },
+            {
+              "Event": "Exit",
+              "NPC": "Penny"
+            }
+          ],
+          "AfterBattle": [
+            {
+              "Event": "Enter",
+              "NPC": "winnieicon"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "好消息，明天是传送带关卡！"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "有巨人吗？没有。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "有成群的火把和法老吗？"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "好吧，这倒是有。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "明天……祝好运。"
+            },
+            {
+              "Event": "Exit",
+              "NPC": "winnieicon"
+            }
+          ]
+        },
+        "LevelType": "PinataParty",
+        "HUD": {
+          "Shovel": true,
+          "TacticalCucumber": true,
+          "PlantFood": true,
+          "BuySun": true
+        },
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(Egypt1Waves@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(SpeedyZombies@LevelModules)"
+        ],
+        "Name": "[12.8 僵尸快跑]",
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(EgyptStage@LevelModules)"
+      }
+    },
+    {
+      "aliases": [
+        "Egypt1Waves"
+      ],
+      "objclass": "WaveGeneratorProperties",
+      "objdata": {
+        "AddToZombiePool": [
+          {
+            "Type": "RTID(mummy@ZombieTypes)"
+          }
+        ],
+        "FlagWaveInterval": 10,
+        "LevelXMLFilename": "egypt1.xml",
+        "WaveCount": 10,
+        "WaveSpendingPointIncrement": 30,
+        "WaveSpendingPoints": 100,
+        "Waves": [
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "3",
+                "Type": "RTID(mummy@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "AddToZombiePool": [
+              {
+                "Type": "RTID(ra@ZombieTypes)"
+              }
+            ],
+            "DisableRandomSpawns": true,
+            "Zombies": [
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "SpawnPlantFoodCount": 1,
+            "Zombies": [
+              {
+                "Row": "5",
+                "Type": "RTID(ra@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "AddToZombiePool": [
+              {
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              }
+            ],
+            "DisableRandomSpawns": true,
+            "SpawnPlantFoodCount": 1,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "SpawnPlantFoodCount": 0,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(ra@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "SpawnPlantFoodCount": 1,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(ra@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "1",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(ra@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(ra@ZombieTypes)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "PresetPlantList": [],
+        "SelectionMethod": "chooser"
+      }
+    },
+    {
+      "aliases": [
+        "BeatTheLevel"
+      ],
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "Description": "[STARCHALLENGE_YETI_DEMO]",
+        "DescriptiveName": "[STARCHALLENGE_YETI_DEMO_NAME]"
+      }
+    }
+  ],
+  "version": 1
+}

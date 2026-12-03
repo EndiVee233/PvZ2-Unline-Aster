@@ -1,0 +1,1057 @@
+{
+  "#comment": "这关多给点双胞和它的装扮碎片",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[这关也和埃及11出怪一样]",
+        "LevelIndex": 110,
+        "LevelNumber": 10,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Story": {
+          "Replay": false,
+          "BeforeBattle": [
+            {
+              "Event": "Enter",
+              "NPC": "Dave"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Dave",
+              "Text": "邻居，今天这关你应该见识过。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Dave",
+              "Text": "就是埃及第11天而已。",
+              "Action": "GENERAL",
+              "Duration": "MEDIUM"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Dave",
+              "Text": "可惜，僵尸们不会掉落能量豆了……",
+              "Action": "EXCITED"
+            },
+            {
+              "Event": "Enter",
+              "NPC": "Penny"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "这话我昨天已经说过了。",
+              "Action": "EXCITED"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Dave",
+              "Text": "嗯？"
+            },
+            {
+              "Event": "Exit",
+              "NPC": "Penny"
+            },
+            {
+              "Event": "Exit",
+              "NPC": "Dave"
+            }
+          ],
+          "AfterBattle": [
+            {
+              "Event": "Enter",
+              "NPC": "winnieicon"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "终于啊，玩家……"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "好消息，明天的关卡会比较好打，还挺有意思的。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "究竟是什么？明天揭晓。"
+            },
+            {
+              "Event": "Exit",
+              "NPC": "winnieicon"
+            }
+          ]
+        },
+        "LevelType": "PinataParty",
+        "HUD": {
+          "Shovel": true,
+          "TacticalCucumber": true,
+          "PlantFood": true,
+          "BuySun": true
+        },
+        "Modules": [
+          "RTID(StandardIntro@LevelModules)",
+          "RTID(DefaultSunDropper@LevelModules)",
+          "RTID(Waves@CurrentLevel)",
+          "RTID(Gravestones@CurrentLevel)",
+          "RTID(SeedBank@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)",
+          "RTID(DefaultZombieWinCondition@LevelModules)"
+        ],
+        "MusicType": "MiniGame_A",
+        "Name": "[12.10 重面挫折]",
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(EgyptStage@LevelModules)"
+      }
+    },
+    {
+      "aliases": [
+        "Waves"
+      ],
+      "objclass": "WaveGeneratorProperties",
+      "objdata": {
+        "AddToZombiePool": [
+          {
+            "Type": "RTID(mummy@ZombieTypes)"
+          }
+        ],
+        "FlagWaveInterval": 12,
+        "LevelXMLFilename": "egypt11.xml",
+        "SpawnColEnd": 9,
+        "SpawnColStart": 2,
+        "WaveCount": 24,
+        "WaveSpendingPointIncrement": 75,
+        "WaveSpendingPoints": 200,
+        "Waves": [
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 2,
+              "Enabled": true,
+              "TimeSpread": 100,
+              "Waves": 2
+            },
+            "SpawnColEnd": 8,
+            "SpawnColStart": 5,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 3,
+              "Enabled": true,
+              "TimeSpread": 300,
+              "Waves": 3
+            },
+            "SpawnColEnd": 9,
+            "SpawnColStart": 6,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 4,
+              "Enabled": true,
+              "TimeSpread": 300,
+              "Waves": 2
+            },
+            "SpawnColEnd": 8,
+            "SpawnColStart": 5,
+            "Zombies": [
+              {
+                "Row": "2",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 5,
+              "Enabled": true,
+              "TimeSpread": 300,
+              "Waves": 3
+            },
+            "SpawnColEnd": 8,
+            "SpawnColStart": 5,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 6,
+              "Enabled": true,
+              "TimeSpread": 300,
+              "Waves": 3
+            },
+            "SpawnColEnd": 7,
+            "SpawnColStart": 4,
+            "Zombies": [
+              {
+                "Row": "5",
+                "Type": "RTID(explorer@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(explorer@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(explorer@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(explorer@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(explorer@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "5",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 7,
+              "Enabled": true,
+              "TimeSpread": 400,
+              "Waves": 4
+            },
+            "SpawnColEnd": 8,
+            "SpawnColStart": 5,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "3",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 8,
+              "Enabled": true,
+              "TimeSpread": 400,
+              "Waves": 4
+            },
+            "SpawnColEnd": 8,
+            "SpawnColStart": 4,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(explorer@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(explorer@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(explorer@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Event": {
+              "Count": 8,
+              "Enabled": true,
+              "TimeSpread": 500,
+              "Waves": 4
+            },
+            "SpawnColEnd": 6,
+            "SpawnColStart": 3,
+            "Zombies": [
+              {
+                "Row": "1",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "SpawnColEnd": 7,
+            "SpawnColStart": 4,
+            "Zombies": [
+              {
+                "Row": "4",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "5",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "SpawnColEnd": 6,
+            "SpawnColStart": 4,
+            "Zombies": [
+              {
+                "Row": "5",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(camel_manyhump@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(explorer@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(explorer@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(explorer@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(explorer@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(explorer@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(tomb_raiser@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "SpawnColEnd": 6,
+            "SpawnColStart": 3,
+            "Zombies": [
+              {
+                "Row": "1",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(pharaoh@ZombieTypes)"
+              },
+              {
+                "Row": "2",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "4",
+                "Type": "RTID(mummy_armor1@ZombieTypes)"
+              },
+              {
+                "Row": "3",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "5",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              },
+              {
+                "Row": "1",
+                "Type": "RTID(mummy_armor2@ZombieTypes)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "Gravestones"
+      ],
+      "objclass": "GravestoneProperties",
+      "objdata": {
+        "Overrides": [
+          {
+            "mX": 8,
+            "mY": 0
+          },
+          {
+            "mX": 4,
+            "mY": 0
+          },
+          {
+            "mX": 3,
+            "mY": 1
+          },
+          {
+            "mX": 4,
+            "mY": 1
+          },
+          {
+            "mX": 6,
+            "mY": 1
+          },
+          {
+            "mX": 8,
+            "mY": 2
+          },
+          {
+            "mX": 2,
+            "mY": 2
+          },
+          {
+            "mX": 5,
+            "mY": 2
+          },
+          {
+            "mX": 7,
+            "mY": 3
+          },
+          {
+            "mX": 3,
+            "mY": 3
+          },
+          {
+            "mX": 5,
+            "mY": 3
+          },
+          {
+            "mX": 2,
+            "mY": 4
+          },
+          {
+            "mX": 6,
+            "mY": 4
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "SeedBank"
+      ],
+      "objclass": "SeedBankProperties",
+      "objdata": {
+        "SelectionMethod": "chooser"
+      }
+    },
+    {
+      "aliases": [
+        "ChallengeModule"
+      ],
+      "objclass": "StarChallengeModuleProperties",
+      "objdata": {
+        "Challenges": [
+          [
+            "RTID(BeatTheLevel@CurrentLevel)"
+          ]
+        ],
+        "ChallengesAlwaysAvailable": true
+      }
+    },
+    {
+      "aliases": [
+        "BeatTheLevel"
+      ],
+      "objclass": "StarChallengeBeatTheLevelProps",
+      "objdata": {
+        "Description": "[STARCHALLENGE_EGYPT_FINALE]",
+        "DescriptiveName": "[STARCHALLENGE_EGYPT_FINALE_NAME]"
+      }
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,415 @@
+{
+  "#comment": "多给点向日葵碎片和它的装扮碎片",
+  "objects": [
+    {
+      "objclass": "LevelDefinition",
+      "objdata": {
+        "Description": "[关键在于记忆，而非手速]",
+        "LevelNumber": 4,
+        "LevelIndex": 119,
+        "Loot": "RTID(DefaultLoot@LevelModules)",
+        "Story": {
+          "Replay": false,
+          "BeforeBattle": [
+            {
+              "Event": "Enter",
+              "NPC": "Penny"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "玩家，是时候拼手速了。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "我相信你会爆发出自己的潜能，以最快的速度翻牌！",
+              "Action": "GENERAL",
+              "Duration": "MEDIUM"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "……",
+              "Action": "EXCITED"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "——正如我刚才所说。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "与其记忆，不如拼手速。",
+              "Action": "GENERAL",
+              "Duration": "MEDIUM"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "请做好心理准备。",
+              "Action": "EXCITED"
+            },
+            {
+              "Event": "Say",
+              "NPC": "Penny",
+              "Text": "祝你好运。",
+              "Action": "EXCITED"
+            },
+            {
+              "Event": "Exit",
+              "NPC": "Penny"
+            }
+          ],
+          "AfterBattle": [
+            {
+              "Event": "Enter",
+              "NPC": "winnieicon"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "我想，你将永远都不会在这种小游戏上失败了。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "享受奖励吧，这是你应得的。"
+            },
+            {
+              "Event": "Say",
+              "NPC": "winnieicon",
+              "Text": "明天，要小心灭火！"
+            },
+            {
+              "Event": "Exit",
+              "NPC": "winnieicon"
+            }
+          ]
+        },
+        "LevelType": "PinataParty",
+        "HUD": {
+          "Shovel": false,
+          "TacticalCucumber": false,
+          "PlantFood": false,
+          "BuySun": false
+        },
+        "Modules": [
+          "RTID(Waves@CurrentLevel)",
+          "RTID(DefaultZombieWinCondition@LevelModules)",
+          "RTID(CamelMinigame@CurrentLevel)",
+          "RTID(ZombiesDeadWinCon@LevelModules)"
+        ],
+        "Name": "[12.5 木乃伊记忆]",
+        "NormalPresentTable": "egypt_normal_01",
+        "ShinyPresentTable": "egypt_shiny_01",
+        "StageModule": "RTID(EgyptStage@LevelModules)",
+        "MusicType": "MiniGame_B"
+      }
+    },
+    {
+      "aliases": [
+        "Waves"
+      ],
+      "objclass": "WaveGeneratorProperties",
+      "objdata": {
+        "AddToZombiePool": [
+          {
+            "Type": "RTID(mummy@ZombieTypes)"
+          }
+        ],
+        "FlagWaveInterval": 13,
+        "LevelXMLFilename": "egypt_challenge_minigame_a.xml",
+        "ResourceGroupNames": [
+          "ZombieEgyptCamelGroup",
+          "ZombieEgyptBasicGroup",
+          "ZombieEgyptCamelTouchGroup"
+        ],
+        "WaveCount": 10,
+        "Waves": [
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_onehump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_onehump_touch@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_onehump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_onehump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_onehump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_onehump_touch@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_onehump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_onehump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_onehump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_onehump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_onehump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_manyhump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_manyhump_touch@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_manyhump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_manyhump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              }
+            ]
+          },
+          {
+            "DisableRandomSpawns": true,
+            "Zombies": [
+              {
+                "Row": "?",
+                "Type": "RTID(camel_manyhump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_manyhump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_twohump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_manyhump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_manyhump_touch@ZombieTypes)"
+              },
+              {
+                "Row": "?",
+                "Type": "RTID(camel_manyhump_touch@ZombieTypes)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "aliases": [
+        "CamelMinigame"
+      ],
+      "objclass": "CamelMinigameProperties",
+      "objdata": {
+        "# Delay time between adjacent camels when a chain rises from the ground": 0,
+        "AdditionalXBufferBetweenChains": 50,
+        "CamelSegmentRiseStagger": 0.33,
+        "CardMatchTime": 0,
+        "CardMatchingTime": 0.5,
+        "CardNoMatchTime": 1.5,
+        "CardTypesUsed": 5,
+        "InitialTutorialZombieRiseDelay": 2,
+        "MaxSpawnX": 600,
+        "MinSpawnXEnd": 200,
+        "MinSpawnXStart": 500
+      }
+    }
+  ],
+  "version": 1
+}

@@ -4,6 +4,37 @@
     {
       "objclass": "LevelDefinition",
       "objdata": {
+        "Rewards": {
+          "RewardList": [
+            {
+              "Type": "t_plantpiece",
+              "ItemName": "sunflower",
+              "Weight": 1
+            },
+            {
+              "Type": "t_avatarpiece",
+              "ItemName": "sunflower",
+              "Weight": 1
+            }
+          ],
+          "ExtraRewardList": [
+            {
+              "Type": "t_plantpiece",
+              "ItemName": "sunflower",
+              "Weight": 1
+            },
+            {
+              "Type": "t_avatarpiece",
+              "ItemName": "sunflower",
+              "Weight": 1
+            }
+          ],
+          "CountList": [
+            3,
+            2,
+            1
+          ]
+        },
         "Description": "[关键在于记忆，而非手速]",
         "LevelNumber": 4,
         "LevelIndex": 119,

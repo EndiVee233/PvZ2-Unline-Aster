@@ -4,6 +4,37 @@
     {
       "objclass": "LevelDefinition",
       "objdata": {
+        "Rewards": {
+          "RewardList": [
+            {
+              "Type": "t_plantpiece",
+              "ItemName": "iceburg",
+              "Weight": 1
+            },
+            {
+              "Type": "t_avatarpiece",
+              "ItemName": "iceburg",
+              "Weight": 1
+            }
+          ],
+          "ExtraRewardList": [
+            {
+              "Type": "t_plantpiece",
+              "ItemName": "iceburg",
+              "Weight": 1
+            },
+            {
+              "Type": "t_avatarpiece",
+              "ItemName": "iceburg",
+              "Weight": 1
+            }
+          ],
+          "CountList": [
+            3,
+            2,
+            1
+          ]
+        },
         "Description": "[全面冻结]",
         "LevelNumber": 6,
         "LevelIndex": 106,
@@ -523,10 +554,10 @@
         "PresetPlantList": [
           "iceburg",
           "peashooter",
-          "sunflower".
+          "sunflower",
           "wallnut",
           "potatomine",
-          "cabbagepult",
+          "cabbagepult"
         ],
         "SelectionMethod": "preset"
       }

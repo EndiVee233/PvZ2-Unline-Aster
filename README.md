@@ -4,6 +4,12 @@
 
 # PvZ2-Unline:Aster
 
+## 当前正式版：A731
+
+[下载 ARM32 / ARM64](https://github.com/EndiVee233/PvZ2-Unline-Aster/releases/tag/A731) · [A731 更新说明](docs/A731-release.md)
+
+A731 是一次温和的整理和补充：现代时光的路线光效更有流动感，秦陵、侏罗纪沼泽和现代时光的关内内容继续保留在体验包中。WSA 建议优先使用 ARM32；ARM64 也一并提供，方便不同设备尝试。下一次 Aster 更新预计不晚于 **2027 年 1 月 15 日**。
+
 ## Unline系列
 - PvZ2:Aster
 - [PvZ2:Iris](https://github.com/EndiVee233/PvZ2-Unline-Iris)
